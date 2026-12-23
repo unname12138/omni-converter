@@ -61,3 +61,7 @@ npm run pack:win
 - `OmniConvert-Setup-1.0.0.exe`（NSIS 安装向导）
 - `OmniConvert-1.0.0-Portable.exe`（绿色免安装便携版）
 - `win-unpacked/OmniConvert.exe`（免解压目录）
+
+## 开源协议
+
+本项目基于 [GNU AGPL-3.0](LICENSE) 协议开源（底层文档引擎依赖 PyMuPDF 等开源组件，同时致谢 `pdf2docx`、`pikepdf`、`pdfplumber`、`sharp`、`FFmpeg`、`LibreOffice` 与 `Electron` 开源生态）。

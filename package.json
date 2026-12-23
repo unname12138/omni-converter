@@ -4,7 +4,7 @@
   "description": "OmniConvert (全能格式转换器) - Offline desktop document, image, and media converter",
   "main": "./out/main/index.js",
   "author": "OmniConvert",
-  "license": "MIT",
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "electron-vite dev",
     "build": "electron-vite build",
