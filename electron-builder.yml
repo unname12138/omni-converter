@@ -1,0 +1,42 @@
+appId: com.omniconvert.desktop
+productName: OmniConvert
+afterPack: scripts/after-pack.cjs
+directories:
+  output: dist_electron
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+  - "!node_modules/ffprobe-static/bin/darwin/**"
+  - "!node_modules/ffprobe-static/bin/linux/**"
+  - "!node_modules/ffprobe-static/bin/win32/ia32/**"
+asarUnpack:
+  - node_modules/sharp/**/*
+  - node_modules/@img/**/*
+  - node_modules/ffmpeg-static/**/*
+  - node_modules/ffprobe-static/index.js
+  - node_modules/ffprobe-static/package.json
+  - node_modules/ffprobe-static/bin/win32/x64/**/*
+extraResources:
+  - from: resources/sidecar/omni-doc-engine
+    to: sidecar/omni-doc-engine
+  - from: build/icon.ico
+    to: icon.ico
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  artifactName: OmniConvert-Setup-${version}.${ext}
+portable:
+  artifactName: OmniConvert-${version}-Portable.${ext}

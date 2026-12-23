@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+python/.venv/
+
+# Build & packaging outputs
+out/
+dist/
+dist_electron/
+resources/sidecar/
+python/build/
+python/dist/
+python/*.spec
+
+# TypeScript & Python caches
+*.tsbuildinfo
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated test fixtures (re-generate via `python scripts/generate_fixtures.py`)
+tests/fixtures/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.env
+.env.local
