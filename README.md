@@ -2,6 +2,26 @@
 
 一款面向 Windows 10/11 的**纯本地离线、无广告、无页数限制、无强制水印**的一体化文档、图片与音视频格式转换桌面软件。
 
+> 前往 [Releases 页面](https://github.com/unname12138/omni-converter/releases) 直接下载 Windows 安装包或免安装便携版。
+
+## 界面预览
+
+| 首页工作台（浅色） | PDF 转 Word 三模式 + 自选输出路径 |
+| :---: | :---: |
+| ![首页工作台](docs/screenshots/home-light.png) | ![PDF 转 Word](docs/screenshots/pdf-to-word.png) |
+
+| 音视频中心（深色 · 智能防膨胀） | 设置与本地环境诊断 |
+| :---: | :---: |
+| ![音视频中心](docs/screenshots/video-compress-dark.png) | ![设置与环境诊断](docs/screenshots/settings-diagnostics.png) |
+
+## 下载使用
+
+前往 [Latest Release](https://github.com/unname12138/omni-converter/releases/latest) 按需选择：
+- **Windows 安装包（`OmniConvert-Setup-1.0.0.exe`）**：推荐日常使用，安装后自动创建桌面快捷方式，双击秒开。
+- **Windows 绿色便携版（`OmniConvert-1.0.0-Portable.exe`）**：免安装单文件，适合 U 盘携带或临时使用（每次启动需短暂静默解压）。
+
+> 提示：除「Word/Excel/PPT 转 PDF」建议本机安装免费开源的 [LibreOffice](https://www.libreoffice.org/) 外，其余 PDF 互转/编辑/压缩、图片转换压缩及音视频转码压缩均已内置引擎，开箱即用。
+
 ## 核心功能
 
 - **PDF 转换中心**：
